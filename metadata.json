@@ -1,0 +1,6 @@
+{
+  "name": "KANA PIX",
+  "description": "A SQL-backed 3D multiplayer open-world sandbox game with customizable avatars, 200+ interactive objects per world, building, combat, friends, and 360° camera views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
